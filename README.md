@@ -44,6 +44,6 @@
 
 <div align="center">
 
-📍 Jeddah, Saudi Arabia · 💼 Open to freelance on **Mostaql** & **Khamsat**
+📍 Jeddah, Saudi Arabia
 
 </div>
