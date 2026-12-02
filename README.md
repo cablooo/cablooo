@@ -35,12 +35,11 @@
 ## 📈 GitHub stats
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=cablooo&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cablooo&layout=compact&theme=tokyonight&hide_border=true" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=cablooo&theme=tokyonight" width="100%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=cablooo&theme=tokyonight" height="165" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=cablooo&theme=tokyonight" height="165" />
   <br/>
   <img src="https://streak-stats.demolab.com?user=cablooo&theme=tokyonight&hide_border=true" />
-  <br/>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=cablooo&theme=tokyo-night&hide_border=true&area=true" width="100%" />
 </div>
 
 <div align="center">
